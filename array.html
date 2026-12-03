@@ -1,0 +1,79 @@
+<html>
+    <script>
+        //menampilkan data pada array siswa
+        let siswa = ["Andi", "Budi", "Citra"];
+
+        document.write("Daftar Siswa:<br><br>");
+
+        for (let i = 0; i < siswa.length; i++) {
+        document.write((i + 1) + ". " + siswa[i] + "<br><br>");
+    }
+
+    // 1. Menghitung Nilai rata-rata 
+        function rataRata(nilai) {
+        let total = 0;
+
+        for (let i = 0; i < nilai.length; i++) {
+            total += nilai[i];
+        }
+
+        return total / nilai.length;
+    }
+
+    let angka = [80, 90, 85, 95, 70];
+
+    console.log("Nilai rata-rata:", rataRata(angka));
+
+    // 2. Mengurutkan Angka
+        function urutkanAngka(angka) {
+        let hasil = [...angka];
+
+        hasil.sort(function(a, b) {
+            return a - b;
+        });
+
+        return hasil;
+    }
+
+    let n = [80, 50, 90, 30, 70];
+
+    console.log(urutkanAngka(n));
+
+    //3. Mencari Angka Terbesar
+        function angkaTerbesar(angka) {
+        let terbesar = angka[0];
+
+        for (let i = 1; i < angka.length; i++) {
+            if (angka[i] > terbesar) {
+                terbesar = angka[i];
+            }
+        }
+
+        return terbesar;
+    }
+
+    let nilai = [80, 50, 90, 30, 70];
+
+    console.log("Angka terbesar:", angkaTerbesar(nilai));
+
+    // 4. Deret Fibonacci
+    function fibonacci(n) {
+    let angka = [];
+
+    for (let i = 0; i < n; i++) {
+        if (i == 0) {
+            angka.push(0);
+        } else if (i == 1) {
+            angka.push(1);
+        } else {
+            angka.push(angka[i - 1] + angka[i - 2]);
+        }
+    }
+
+    console.log(angka);
+}
+
+fibonacci(10);
+
+    </script>
+</html>

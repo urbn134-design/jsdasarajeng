@@ -1,0 +1,274 @@
+<html>
+   <script>
+// //DASAR NO.1
+// let n = Number(prompt("Masukkan nilai n:"));
+// let i = 1;
+
+// while (n >= i) {
+//   console.log(i);
+//   i = i + 1;
+// }
+
+// //NO.2
+//  let batasAwal = Number(prompt("Masukan batas Awal:"));
+//  let batasAkhir = Number(prompt("Masukan batas Akhir"));
+//  let i = batasAwal;
+
+//  while (i <= batasAkhir && i >0) {
+//    console.log(i)
+//    i = i + 1
+//  }
+
+// //NO.3
+//  let batasAwal = Number(prompt("Masukan batas Awal:"));
+//  let batasAkhir = Number(prompt("Masukan batas Akhir"));
+//  let i = batasAwal;
+
+//    while (i <= batasAkhir) {
+//       if (i % 2 == 1) {
+//          console.log(i);
+//       }
+//       i = i + 1;
+//    }
+
+// //NO.4
+//     let batasAwal = Number(prompt("Masukan batas Awal:"));
+//     let batasAkhir = Number(prompt("Masukan batas Akhir"));
+//     let i = batasAwal;
+
+//     while (i <= batasAkhir) {
+//       if (i % 5 == 0) {
+//          console.log(i);
+//       }
+//       i = i + 1;
+//     }
+
+
+
+// //MENENGAH no.1
+//     let batasAwal = Number(prompt("Masukan batas Awal:"));
+//     let batasAkhir = Number(prompt("Masukan batas Akhir"));
+//     let i = batasAwal;
+//     let total = 0;
+
+//     while (i <= batasAkhir) {
+//       if (i % 2 == 0) {
+//          total = total + 1;
+//       }
+//       i = i + 1;
+//     }
+//     console.log(total);
+
+
+//    //no.2
+//     let batasAwal = Number(prompt("Masukan batas Awal:"));
+//     let batasAkhir = Number(prompt("Masukan batas Akhir"));
+//     let i = batasAwal;
+//     let total = 0;
+
+//     while (i <= batasAkhir) {
+//       if (i % 2 == 1) {
+//          total = total + i;
+//       }
+//       i = i + 1;
+//     }
+//     console.log(total);
+
+
+//     //no.3
+//       let batasAwal = Number(prompt("Masukkan batas awal:"));
+//       let batasAkhir = Number(prompt("Masukkan batas akhir:"));
+
+//       let i = batasAwal;
+//       let total = 0;
+//       let jumlah = 0;
+
+//       while (i <= batasAkhir) {
+//          total = total + i;
+//          jumlah = jumlah + 1;
+//          i = i + 1;
+//       }
+
+//       let rata = total / jumlah;
+
+//       console.log("Rata-rata: " + rata);
+
+
+    //NO.4
+//     let pilihan;
+
+// while (pilihan !== 3) {
+//     console.log("===== MENU UTAMA =====");
+//     console.log("[1] Luas Segitiga");
+//     console.log("[2] Luas Persegi Panjang");
+//     console.log("[3] Exit");
+
+//     pilihan = Number(prompt("Masukkan pilihan No.: "));
+
+//     if (pilihan === 1) {
+//         let alas = Number(prompt("Masukkan alas: "));
+//         let tinggi = Number(prompt("Masukkan tinggi: "));
+
+//         let luas = 0.5 * alas * tinggi;
+
+//         console.log("Luas Segitiga = " + luas);
+
+//     } else if (pilihan === 2) {
+//         let panjang = Number(prompt("Masukkan panjang: "));
+//         let lebar = Number(prompt("Masukkan lebar: "));
+
+//         let luas = panjang * lebar;
+
+//         console.log("Luas Persegi Panjang = " + luas);
+
+//     } else if (pilihan === 3) {
+//         console.log("Program selesai. Terima kasih!");
+
+//     } else {
+//         console.log("Pilihan tidak valid!");
+//     }
+// }
+
+
+
+// //MAHIR no.1
+// let n = Number(prompt("Masukkan angka:"));
+// let faktorial = 1;
+// let i = 1;
+
+// while (i <= n) {
+//     faktorial = faktorial * i;
+//     i++;
+// }
+
+// console.log(n + "! = " + faktorial);
+
+
+// //no.2
+// let n = Number(prompt("Masukkan angka:"));
+// let faktorial = 1;
+// let i = n;
+// let hasil = "";
+
+// while (i >= 1) {
+//     hasil = hasil + i;
+
+//     if (i > 1) {
+//         hasil = hasil + "*";
+//     }
+
+//     faktorial = faktorial * i;
+//     i--;
+// }
+
+// console.log(n + "!=" + hasil + "=" + faktorial);
+
+
+// //no.3
+// let n = Number(prompt("Masukkan jumlah deret Fibonacci:"));
+
+// let a = 0;
+// let b = 1;
+// let i = 1;
+
+// let hasil = "";
+
+// while (i <= n) {
+//     hasil = hasil + a + " ";
+
+//     let berikutnya = a + b;
+//     a = b;
+//     b = berikutnya;
+
+//     i++;
+// }
+
+// console.log("Deret Fibonacci: " + hasil);
+
+
+// //no.4
+// let a = Number(prompt("Masukkan bilangan pertama:"));
+// let b = Number(prompt("Masukkan bilangan kedua:"));
+
+// let i = 1;
+// let fpb = 1;
+
+// while (i <= a && i <= b) {
+//     if (a % i == 0 && b % i == 0) {
+//         fpb = i;
+//     }
+
+//     i++;
+// }
+
+// console.log("FPB dari " + a + " dan " + b + " adalah " + fpb);
+
+
+// //no.5
+// let rumana = 0;
+// let muhidin = 0;
+// let pilihan;
+
+// while (true) {
+//     console.log("===== KANDIDAT KETUA KELAS =====");
+//     console.log("[1] Rumana");
+//     console.log("[2] Muhidin");
+//     console.log("[3] Cetak Rekap (khusus panitia)");
+
+//     pilihan = Number(prompt("Masukkan pilihan:"));
+
+//     if (pilihan === 1) {
+//         rumana++;
+//         alert("Kamu memilih Rumana. Terima kasih!");
+
+//     } else if (pilihan === 2) {
+//         muhidin++;
+//         alert("Kamu memilih Muhidin. Terima kasih!");
+
+//     } else if (pilihan === 3) {
+//         let username = prompt("Masukkan username:");
+//         let password = prompt("Masukkan password:");
+
+//         if (username === "admin" && password === "12345") {
+//             console.log("===== REKAP HASIL PEMILIHAN =====");
+//             console.log("Rumana  : " + rumana + " suara");
+//             console.log("Muhidin : " + muhidin + " suara");
+//             console.log("Total suara: " + (rumana + muhidin));
+
+//             alert("Rekap berhasil ditampilkan di Console!");
+//             break;
+
+//         } else {
+//             alert("Username atau password salah!");
+//         }
+
+//     } else {
+//         alert("Pilihan tidak valid!");
+//     }
+// }
+
+
+//no.6
+// let n = Number(prompt("Masukkan nilai n (minimal 3):"));
+// let hasil = "";
+
+// if (n >= 3) {
+//     for (let i = 1; i <= n; i++) {
+//         for (let j = 1; j <= n - i; j++) {
+//             hasil = hasil + "0";
+//         }
+
+//         for (let k = 1; k <= (2 * i - 1); k++) {
+//             hasil = hasil + "*";
+//         }
+
+//         hasil = hasil + "\n";
+//     }
+
+//     console.log(hasil);
+// } else {
+//     console.log("Nilai n harus minimal 3!");
+// }
+
+   </script>
+</html>
